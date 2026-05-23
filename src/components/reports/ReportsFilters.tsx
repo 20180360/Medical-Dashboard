@@ -1,5 +1,5 @@
 
-import { ChevronDown, Phone, RotateCcw, Search, User, Users } from "lucide-react";
+import { ChevronDown, Phone, RotateCcw, User, Users } from "lucide-react";
 import React from "react";
 import { useTranslation } from "react-i18next";
 import type { Props } from "../../types/user";
