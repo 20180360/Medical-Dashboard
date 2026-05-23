@@ -1,5 +1,5 @@
 import { X } from "lucide-react";
-import type { Modal, User } from "../../types/user";
+import type { Modal } from "../../types/user";
 import { useTranslation } from "react-i18next";
 
 
