@@ -1,0 +1,10 @@
+{
+  "totalUsers": "إجمالي المستخدمين",
+  "registeredUsers": "المستخدمون المسجلون",
+
+  "filteredUsers": "المستخدمون المطابقون",
+  "matchingFilters": "المطابقون للفلاتر",
+
+  "currentPage": "الصفحة الحالية",
+  "activePage": "الصفحة النشطة"
+}

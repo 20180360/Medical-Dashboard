@@ -1,0 +1,23 @@
+{
+ 
+    "header": "Search and filter patient reports",
+
+    "patientName": "Patient Name",
+    "gender": "Gender",
+    "mobile": "Mobile Number",
+    "ageFrom": "Age From",
+    "ageTo": "Age To",
+    "male": "Male",
+"female": "Female",
+
+    "allGenders": "All genders",
+    "minAge": "Min age",
+    "maxAge": "Max age",
+
+    "placeholders": {
+      "patientName": "e.g. Alfredo Welch",
+      "mobile": "e.g. 03-8235-0190"
+    },
+
+    "reset": "Reset"
+  }

@@ -1,0 +1,23 @@
+{
+  
+    "header": "البحث وتصفية تقارير المرضى",
+
+    "patientName": "اسم المريض",
+    "gender": "النوع",
+    "mobile": "رقم الهاتف",
+    "ageFrom": "العمر من",
+    "ageTo": "العمر إلى",
+   " male": "ذكر",
+"female": "أنثى",
+
+    "allGenders": "كل الأنواع",
+    "minAge": "أقل عمر",
+    "maxAge": "أكبر عمر",
+
+    "placeholders": {
+      "patientName": "مثال: Alfredo Welch",
+      "mobile": "مثال: 03-8235-0190"
+    },
+
+    "reset": "إعادة تعيين"
+  }

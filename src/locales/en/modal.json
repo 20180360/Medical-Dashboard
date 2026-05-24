@@ -1,0 +1,10 @@
+{
+  "patient": "Patient",
+  "medicalReport": "Medical Report",
+  "age": "Age",
+  "years": "years",
+  "gender": "Gender",
+  "email": "Email",
+  "phone": "Phone Number",
+  "close": "Close"
+}

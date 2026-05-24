@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "id": "#",
+    "patient": "Patient",
+    "age": "Age",
+    "gender": "Gender",
+    "email": "Email",
+    "phone": "Phone",
+    "actions": "Actions"
+  },
+
+  "patientProfile": "Patient Profile",
+
+  "male": "Male",
+  "female": "Female"
+}

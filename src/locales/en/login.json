@@ -1,0 +1,26 @@
+{
+ 
+    "title": "Medical Reports",
+    "subtitle": "Sign in to your account",
+
+    "username": "Username",
+    "password": "Password",
+
+    "placeholders": {
+      "username": "Enter your username",
+      "password": "Enter your password"
+    },
+
+    "forgotPassword": "Forgot Password?",
+
+    "buttons": {
+      "signIn": "Sign In",
+      "signingIn": "Signing in..."
+    },
+
+    "errors": {
+      "invalidCredentials": "Invalid Credentials",
+      "usernameRequired": "Username is required",
+      "passwordMin": "Password must be at least 6 chars"
+    }
+  }

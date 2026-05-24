@@ -1,0 +1,10 @@
+{
+  "totalUsers": "Total Users",
+  "registeredUsers": "Registered users",
+
+  "filteredUsers": "Filtered Users",
+  "matchingFilters": "Matching filters",
+
+  "currentPage": "Current Page",
+  "activePage": "Active page"
+}

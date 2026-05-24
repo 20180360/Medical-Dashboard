@@ -1,0 +1,26 @@
+{
+   
+    "title": "التقارير الطبية",
+    "subtitle": "سجل الدخول إلى حسابك",
+
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+
+    "placeholders": {
+      "username": "أدخل اسم المستخدم",
+      "password": "أدخل كلمة المرور"
+    },
+
+    "forgotPassword": "نسيت كلمة المرور؟",
+
+    "buttons": {
+      "signIn": "تسجيل الدخول",
+      "signingIn": "جاري تسجيل الدخول..."
+    },
+
+    "errors": {
+      "invalidCredentials": "بيانات الدخول غير صحيحة",
+      "usernameRequired": "اسم المستخدم مطلوب",
+      "passwordMin": "كلمة المرور يجب أن تكون 6 أحرف على الأقل"
+    }
+  }
